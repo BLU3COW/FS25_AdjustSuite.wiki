@@ -1,8 +1,9 @@
-# Modules
+# Modules | Module
 
-FS25_AdjustSuite is split into modules. Modules can be enabled or disabled through the settings file.
+AdjustSuite is split into modules. Modules can be enabled or disabled through the settings file.
+AdjustSuite ist in Module unterteilt. Die Module können über die Einstellungsdatei aktiviert oder deaktiviert werden.
 
-## Included Modules
+## Included Modules | Enthaltene Module
 
 | Module | Englisch | Germany |
 | --- | --- | --- |
@@ -15,22 +16,19 @@ FS25_AdjustSuite is split into modules. Modules can be enabled or disabled throu
 | ABP | Adjust Brake Power | Bremskraft anpassen |
 | ADR | Adjust Discharge Rate | Entladerate anpassen |
 
-## German Names
+## Reporting Module Issues 
 
-| Module | Deutsch |
-| --- | --- |
-| AFV | Fuellvolumen |
-| AMP | Motorleistung |
-| AWS | Arbeitsgeschwindigkeit |
-| AWW | Arbeitsbreite |
-| APW | Pickupbreite |
-| ADS | Fahrgeschwindigkeit |
-| ABP | Bremskraft |
-| ADR | Entladerate |
+Please use the [“Issues”](https://github.com/BLU3COW/FS25_AdjustSuite/issues/new/choose) section to report problems.
 
-## Reporting Module Issues
+- AdjustSuite version
+- Farming Simulator 25 version
+- Vehicle, attachment, or production involved
+- Steps to reproduce
+- Relevant `log.txt` entries
 
-When opening an issue, select the affected module in the issue template and include:
+## Probleme mit einem Modul melden
+
+Bitte nutzen Sie den Bereich [„Issues“](https://github.com/BLU3COW/FS25_AdjustSuite/issues/new/choose), um Probleme zu melden.
 
 - AdjustSuite version
 - Farming Simulator 25 version
