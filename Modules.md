@@ -4,16 +4,16 @@ FS25_AdjustSuite is split into modules. Modules can be enabled or disabled throu
 
 ## Included Modules
 
-| Module | Name | Purpose |
+| Module | Englisch | Germany |
 | --- | --- | --- |
-| AFV | Adjust Fill Volume | Change fill volume / capacity |
-| AMP | Adjust Motor Power | Change motor power |
-| AWS | Adjust Working Speed | Change working speed |
-| AWW | Adjust Working Width | Change working width |
-| APW | Adjust Pickup Width | Change pickup width |
-| ADS | Adjust Driving Speed | Change driving speed |
-| ABP | Adjust Brake Power | Change brake power |
-| ADR | Adjust Discharge Rate | Change discharge rate |
+| AFV | Adjust Fill Volume | Fuellvolumen anpassen |
+| AMP | Adjust Motor Power | Motorleistung anpassen |
+| AWS | Adjust Working Speed | Arbeitsgeschwindigkeit anpassen |
+| AWW | Adjust Working Width | Arbeitsbreite anpassen |
+| APW | Adjust Pickup Width | Pickupbreite anpassen |
+| ADS | Adjust Driving Speed | Fahrgeschwindigkeit anpassen |
+| ABP | Adjust Brake Power | Bremskraft anpassen |
+| ADR | Adjust Discharge Rate | Entladerate anpassen |
 
 ## German Names
 
