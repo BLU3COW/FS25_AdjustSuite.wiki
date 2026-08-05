@@ -2,8 +2,8 @@
 
 - [Home](Home)
 - [Installation](Installation)
-- [Modules](Modules)
-- [Settings](Settings)
+- [Modules | Module](Modules)
+- [Settings | Einstellungen](Settings)
 - [Troubleshooting](Troubleshooting)
 - [Translations](Translations)
 
