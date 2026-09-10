@@ -29,4 +29,29 @@ By default, only **Real** is enabled.
 
 ## Deutsch
 
-Die Einstellungsdatei wird beim ersten Start des Mods erstellt. Dort koennen Wertebereiche, Preise, einzelne Module und die Anzeige im Hilfemenue angepasst werden.
+FS25_AdjustSuite erstellt die Einstellungsdatei, nachdem der Mod zum ersten Mal gestartet wurde.
+
+Die Einstellungsdatei wird im `modSettings`-Bereich von Farming Simulator 25 angelegt. Darüber lassen sich aktivierte Wertebereiche, Preise, einzelne Module und die Anzeige im Hilfemenü konfigurieren.
+
+### Wertebereiche
+
+| Bereich | Werte |
+| --- | --- |
+| Real | +20 % bis -20 % in 5 %-Schritten |
+| Unreal | +200 % bis -80 % in 20 %-Schritten |
+| Extrem | bis zu +800 % in 100 %-Schritten |
+
+Standardmäßig ist nur **Real** aktiviert.
+
+### Was konfiguriert werden kann
+
+- Aktivierte Wertebereiche
+- Verfügbarkeit der Module
+- Preisverhalten
+- Anzeige im Hilfemenü
+
+### Empfehlungen
+
+- Für ein ausgewogenes Spielerlebnis mit **Real** beginnen.
+- **Unreal** oder **Extrem** nur aktivieren, wenn gezielt stärkere Veränderungen gewünscht sind.
+- Nach manuellen Änderungen an der Einstellungsdatei den Spielstand neu starten und `log.txt` prüfen.

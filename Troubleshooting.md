@@ -31,4 +31,31 @@ Include as much of this as possible:
 
 ## Deutsch
 
-Bei Fehlern bitte immer Version, betroffene Module, genaue Schritte und relevante Ausschnitte aus `log.txt` angeben. Das macht die Fehlersuche deutlich schneller.
+### Vor dem Melden eines Fehlers
+
+Bitte zunächst diese Punkte prüfen:
+
+1. Die aktuellste verfügbare FS25_AdjustSuite-Version verwenden.
+2. Eine aktuelle Farming Simulator 25-Version verwenden.
+3. Versuchen, den Fehler nach einem Neustart des Spiels zu reproduzieren.
+4. Wenn möglich, ohne fremde Mods testen.
+5. `log.txt` auf Warnungen oder Fehler prüfen.
+
+### Nützliche Angaben für Meldungen
+
+Bitte so viel wie möglich davon angeben:
+
+- AdjustSuite-Version
+- Farming Simulator 25-Version
+- Plattform bzw. Store-Version
+- Betroffenes Modul
+- Fahrzeug, Anbaugerät, Map oder Server-Setup
+- Schritte zur Reproduktion
+- Relevante `log.txt`-Ausschnitte
+- Screenshots oder kurze Videos
+
+### Wo gemeldet werden kann
+
+- Reproduzierbare Fehler: https://github.com/BLU3COW/FS25_AdjustSuite/issues/new?template=bug_report.yml
+- Fragen und Kompatibilitätschecks: https://github.com/BLU3COW/FS25_AdjustSuite/discussions
+- Übersetzungsprobleme: https://github.com/BLU3COW/FS25_AdjustSuite/issues/new?template=localization.yml

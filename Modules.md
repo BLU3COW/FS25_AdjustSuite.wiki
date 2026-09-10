@@ -5,7 +5,7 @@ AdjustSuite ist in Module unterteilt. Die Module können über die Einstellungsd
 
 ## Included Modules | Enthaltene Module
 
-| Module | Englisch | Germany |
+| Module | Englisch | Deutsch |
 | --- | --- | --- |
 | AFV | Adjust Fill Volume | Fuellvolumen anpassen |
 | AMP | Adjust Motor Power | Motorleistung anpassen |
@@ -30,8 +30,8 @@ Please use the [“Issues”](https://github.com/BLU3COW/FS25_AdjustSuite/issues
 
 Bitte nutzen Sie den Bereich [„Issues“](https://github.com/BLU3COW/FS25_AdjustSuite/issues/new/choose), um Probleme zu melden.
 
-- AdjustSuite version
-- Farming Simulator 25 version
-- Vehicle, attachment, or production involved
-- Steps to reproduce
-- Relevant `log.txt` entries
+- AdjustSuite-Version
+- Farming Simulator 25-Version
+- Betroffenes Fahrzeug, Anbaugerät oder Produktion
+- Schritte zur Reproduktion
+- Relevante `log.txt`-Einträge
