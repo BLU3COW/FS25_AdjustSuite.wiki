@@ -20,6 +20,7 @@ By default, only **Real** is enabled.
 - Module availability
 - Price behavior
 - Help menu display
+- Whether AFV, AFC, and APC respect a capacity that another mod (such as AdjustStorageCapacity) has changed at runtime, instead of overwriting it (`EXTERNALCAPACITY`, off by default) - see [Troubleshooting](Troubleshooting) for details on mod compatibility
 
 ## Recommendations
 
@@ -49,6 +50,7 @@ Standardmäßig ist nur **Real** aktiviert.
 - Verfügbarkeit der Module
 - Preisverhalten
 - Anzeige im Hilfemenü
+- Ob AFV, AFC und APC eine von einem anderen Mod (z. B. AdjustStorageCapacity) zur Laufzeit geänderte Kapazität respektieren, statt sie zu überschreiben (`EXTERNALCAPACITY`, standardmäßig deaktiviert) - siehe [Troubleshooting](Troubleshooting) für Details zur Mod-Kompatibilität
 
 ### Empfehlungen
 

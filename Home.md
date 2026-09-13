@@ -17,6 +17,7 @@ FS25_AdjustSuite is a Farming Simulator 25 mod for adjusting vehicles and attach
 - Adjust fill volume, motor power, working speed, working width, pickup width, driving speed, brake power, and discharge rate.
 - Use realistic or extended adjustment ranges.
 - Configure modules and display behavior through the mod settings file.
+- Compatible with Courseplay, AutoDrive, and Precision Farming, with an optional setting for AdjustStorageCapacity and similar capacity-editing mods (see [Settings](Settings)).
 
 ## Support
 
